@@ -1,0 +1,1 @@
+This page details the Data Catalog proper, which details metadata associated with datasets, including data governance.
